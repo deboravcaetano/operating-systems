@@ -3,6 +3,8 @@
 > This project implements a bash command execution orchestration system, composed of two C programs, runner and controller, which communicate exclusively through named pipes (FIFOs).
 > The runner allows users to submit commands for execution. The controller centralizes the scheduling, controlling the number of simultaneous running commands and supporting multiple scheduling policies: Round-Robin, MLFQ, Stride, FCFS, and Random.
 
+> Final grade: 20/20 ⭐
+
 ## Project Structure
 
 ```plaintext
