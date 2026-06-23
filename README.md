@@ -34,6 +34,7 @@
 ```bash
 make clean
 make
+```
 
 ## Usage
 
